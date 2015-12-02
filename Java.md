@@ -1,4 +1,4 @@
-`function extractHdImg(src_img){
+function extractHdImg(src_img){
 
 for(var px of src_img.values()){
 
@@ -12,4 +12,4 @@ px.setBlue(16*(px.getBlue()%16));
 
 return src_img;
 
-}`
+}
