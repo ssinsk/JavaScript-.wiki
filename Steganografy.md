@@ -1,5 +1,4 @@
 Code to hide and extract image:
-
 // Steganography 
 var ShowImage= new SimpleImage("smallpanda.png");
 var HideImage= new SimpleImage("smalllion.jpg");
