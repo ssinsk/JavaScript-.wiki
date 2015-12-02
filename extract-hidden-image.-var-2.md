@@ -1,5 +1,4 @@
-`
-function extract(im){
+ function extract(im){
   var nim = new SimpleImage(im.width, im.height);    
     
   for(var px of im.values()){
@@ -18,9 +17,8 @@ function extract(im){
     
   }
   return nim;
-}
+ }
 
-var start = new SimpleImage("test1.png");
-start = extract(start);
-print(start);
-`
+ var start = new SimpleImage("test1.png");
+ start = extract(start);
+ print(start);
