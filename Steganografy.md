@@ -1,4 +1,4 @@
-Code to hide and extract image:
+`Code to hide and extract image:
 
 // Steganography 
 var ShowImage= new SimpleImage("smallpanda.png");
@@ -108,4 +108,4 @@ for(var extpx of extImg.values()){
     extpx= extHid(oripx,extpx,BIT);
 }
 
-print(extImg);
+print(extImg);`
