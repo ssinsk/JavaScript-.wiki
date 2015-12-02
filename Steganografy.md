@@ -1,4 +1,4 @@
-Code to hide and extract image:
+  { Code to hide and extract image:
 
 // Steganography 
 
@@ -60,6 +60,7 @@ function chopcrS(pixel,bit)
 
   return pixel;
 }
+   }
 
 function shiftcrH(pixel,bit)
 
