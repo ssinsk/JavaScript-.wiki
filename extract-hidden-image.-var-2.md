@@ -1,3 +1,4 @@
+`
 function extract(im){
   var nim = new SimpleImage(im.width, im.height);    
     
@@ -22,3 +23,4 @@ function extract(im){
 var start = new SimpleImage("test1.png");
 start = extract(start);
 print(start);
+`
