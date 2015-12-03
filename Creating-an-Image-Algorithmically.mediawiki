@@ -1,66 +1,72 @@
- function dist(pixel, x0,y0) {
-     var x = pixel.getX();
-     var y = pixel.getY();
-     return Math.sqrt((x-x0)*(x-x0)+(y-y0)*(y-y0));
+ function dist(pixel, x0, y0) {
+   var x = pixel.getX();
+   var y = pixel.getY();
+   return Math.sqrt((x - x0) * (x - x0) + (y - y0) * (y - y0));
  }
  function dist1(pixel, x, y) {
-     var dx = pixel.getX() - x;
-     var dy = pixel.getY() - y;
-     return Math.sqrt(dx * dx + dy *dy)/1.5;
+   var dx = pixel.getX() - x;
+   var dy = pixel.getY() - y;
+   return Math.sqrt(dx * dx + dy * dy) / 1.5;
  }
- //start with a blank image
-var image = new SimpleImage(256,256);
- 
- 
-for(var px of image.values()){
-    var x0=px.getX(); 
-    var y0=px.getY();
-    //Set Background Color
-    px.setRed(0); 
-    px.setGreen(102); 
-    px.setBlue(255);
-    //Draw the background stars
-    if(Math.random()>0.995){
-        px.setRed(255);
-        px.setGreen(255);
-        px.setBlue(255);
-    }
-    
-//(dist(pixel, 128, 128)< 60){
+ function setColor(pixel, r, g, b) {
+     pixel.setRed(r);
+     pixel.setGreen(g);
+     pixel.setBlue(b);
+   }
+   //start with a blank image
+ var image = new SimpleImage(256, 256);
+ for (var px of image.values()) {
+   //Set Background Color
+   px.setRed(0);
+   px.setGreen(102);
+   px.setBlue(255);
+   //Draw the background stars
+   if (Math.random() > 0.995) {
+     px.setRed(255);
+     px.setGreen(255);
+     px.setBlue(255);
+   }
+   //(dist(pixel, 128, 128)< 60){
+   if (dist(px, 125, 205) <= 50) {
+     px.setRed((255 - 2 * dist(px, 125, 205)));
+     px.setGreen((255 - 2 * dist(px, 125, 205)));
+     px.setBlue((255 - 2 * dist(px, 125, 205)));
+   }
+   if (dist(px, 125, 135) <= 35) {
+     px.setRed((255 - 2 * dist(px, 125, 135)));
+     px.setGreen((255 - 2 * dist(px, 125, 135)));
+     px.setBlue((255 - 2 * dist(px, 125, 135)));
+   }
+   if (dist(px, 125, 85) <= 20) {
+     px.setRed((255 - 2 * dist(px, 125, 85)));
+     px.setGreen((255 - 2 * dist(px, 125, 85)));
+     px.setBlue((255 - 2 * dist(px, 125, 85)));
+   }
+   if (dist(px, 125, 85) <= 20) {
+     px.setRed((255 - 2 * dist(px, 125, 85)));
+     px.setGreen((255 - 2 * dist(px, 125, 85)));
+     px.setBlue((255 - 2 * dist(px, 125, 85)));
+   }
+ }
+ for (var px of image.values()) {
+   if (dist1(px, 130, 85) <= 2) {
+     px.setRed(0);
+     px.setGreen(0);
+     px.setBlue(0);
+   }
+   if (dist1(px, 120, 85) <= 2) {
+     px.setRed(0);
+     px.setGreen(0);
+     px.setBlue(0);
+   }
+ }
+ for (var pixel of image.values()) {
+   if (pixel.getY() > 95) {
 
-    if (dist(px,125,205) <=50) {
-        px.setRed((255-2*dist(px,125,205)));
-        px.setGreen((255-2*dist(px,125,205)));
-        px.setBlue((255-2*dist(px,125,205)));
-    }
-   
-    if (dist(px,125,135) <=35) {
-        px.setRed((255-2*dist(px,125,135)));
-        px.setGreen((255-2*dist(px,125,135)));
-        px.setBlue((255-2*dist(px,125,135)));
-    }
-        if (dist(px,125,85) <=20) {
-        px.setRed((255-2*dist(px,125,85)));
-        px.setGreen((255-2*dist(px,125,85)));
-        px.setBlue((255-2*dist(px,125,85)));
-    }
-        if (dist(px,125,85) <=20) {
-        px.setRed((255-2*dist(px,125,85)));
-        px.setGreen((255-2*dist(px,125,85)));
-        px.setBlue((255-2*dist(px,125,85)));
-    }
-        if (dist(px,120,85) <=2) {
-        px.setRed(0);
-        px.setGreen(0);
-        px.setBlue(0);
-    }
-        if (dist(px,130,85) <=2) {
-        px.setRed(0);
-        px.setGreen(0);
-        px.setBlue(0);
-    }
-} 
-
- 
+     if (dist(pixel, 125, 97) < 5) {
+       setColor(pixel, 255, 0, 255);
+     }
+   }
+ }
  //print whatever you made
  print(image);
