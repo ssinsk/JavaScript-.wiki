@@ -1,3 +1,5 @@
+# **JavaScript**
+
 [1.1. Sum of two numbers](https://github.com/ssinsk/java/wiki/1.1.-Sum-of-two-numbers)
 
 [1.2. If Else](https://github.com/ssinsk/java/wiki/1.2.-If---Else)
