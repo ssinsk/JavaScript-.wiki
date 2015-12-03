@@ -48,7 +48,7 @@ Code to hide and extract image:
  }
  var outImg= new SimpleImage(crw,crh);
  for(var px of outImg.values())
-{ var x=px.getX(); var y=px.getY();
+ { var x=px.getX(); var y=px.getY();
   var pxS= crSImg.getPixel(x,y);
   var pxH= crHImg.getPixel(x,y);
     px=combine(chopcrS(pxS,BIT),shiftcrH(pxH,BIT),px);
