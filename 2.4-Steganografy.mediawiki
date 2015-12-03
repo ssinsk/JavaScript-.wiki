@@ -71,10 +71,9 @@ Code to hide and extract image:
     extpx= extHid(oripx,extpx,BIT);
  }
  print(extImg);
- Code to extract message from Drew's pic:
 
-//extract hidden img of Drew
- var outImg= new SimpleImage("DrewHiding2bitMessage.png");
+//extract hidden img 
+ var outImg= new SimpleImage("image3.png");
  var BIT=2;
  var crw=outImg.getWidth(); var crh=outImg.getHeight();
  function extHid(inpx,extpx,bit){
