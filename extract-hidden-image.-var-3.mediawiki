@@ -9,10 +9,10 @@
     npx.setBlue(transform(px.getBlue()));
   }
   return nim;
-}
-function transform(num) {
+ }
+ function transform(num) {
     return (num - ( Math.floor(num /16) * 16)) * 16 + 16;
-}
-var start = new SimpleImage("test1.png");
-start = extract(start);
-print(start);
+ }
+ var start = new SimpleImage("test1.png");
+ start = extract(start);
+ print(start);
