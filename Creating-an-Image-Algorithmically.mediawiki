@@ -14,8 +14,8 @@
     pixel.setBlue(b);
  }
  //start with a blank image
-var image = new SimpleImage(256,256);
-for(var px of image.values()){
+ var image = new SimpleImage(256,256);
+ for(var px of image.values()){
     //Set Background Color
     setColor(px, 0, 102, 255); 
     //Draw the background snowlakes
@@ -40,8 +40,8 @@ for(var px of image.values()){
         px.setGreen((255-2*dist(px,125,85)));
         px.setBlue((255-2*dist(px,125,85)));
     }
-} 
-//
+ } 
+ //
   for (var px of image.values()){
      if (dist1(px,130,85) <=2) {
      setColor(px, 0, 0, 0); }
@@ -50,8 +50,7 @@ for(var px of image.values()){
      }}
  for (var pixel of image.values()){
      if (pixel.getY() > 95) {
-     
-     if (dist(pixel, 125, 97)< 5){
+          if (dist(pixel, 125, 97)< 5){
         setColor(pixel, 255, 0, 255);
      }}}
  print(image);
