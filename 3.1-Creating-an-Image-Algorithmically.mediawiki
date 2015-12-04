@@ -1,4 +1,4 @@
-    function dist(pixel, x0, y0) {
+ function dist(pixel, x0, y0) {
       var dx1 = pixel.getX() - x0;
       var dy1 = pixel.getY() - y0;
       return Math.sqrt(dx1 * dx1 + dy1 * dy1);
@@ -44,10 +44,7 @@
       }
     }
     for (var px of image.values()) {
-      if (dist1(px, 130, 85) <= 2) {
-        setColor(px, 0, 0, 0);
-      }
-      if (dist1(px, 120, 85) <= 2) {
+      if (dist1 (px, 130, 85)  <= 2 || (dist1(px, 120, 85)) <= 2) {
         setColor(px, 0, 0, 0);
       }
     }
