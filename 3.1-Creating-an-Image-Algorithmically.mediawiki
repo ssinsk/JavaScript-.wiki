@@ -1,3 +1,5 @@
+ //http://codepen.io/olgaos/pen/zrYxEJ 
+
  function dist(pixel, x0,y0) {
      var x = pixel.getX();
      var y = pixel.getY();
