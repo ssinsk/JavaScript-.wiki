@@ -15,3 +15,5 @@
 [2.4 Steganografy](https://github.com/ssinsk/java/wiki/2.4-Steganografy)
 
 [4.1 Interest Earned](https://github.com/ssinsk/java/wiki/4.1-Interest_Earned)
+
+[4.2 Restaurant Bill]  (https://github.com/ssinsk/java/wiki/4.2-Restaurant-Bill)
