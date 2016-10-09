@@ -12,6 +12,8 @@
  Write a program that asks for the principal, 
  the interest rate, and the number of times the interest is compounded.
  */
+
+
 package interestearned;
 import javax.swing.JOptionPane;
 // import Decimal Format class 
