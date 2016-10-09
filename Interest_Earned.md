@@ -20,7 +20,6 @@ import javax.swing.JOptionPane;
 import java.text.DecimalFormat;
 public class InterestEarned 
 {
-
  	public static void main(String [] args)
  	{       
                 String inputString; // For reading input
