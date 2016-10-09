@@ -21,3 +21,5 @@
 [4.1 Interest Earned](https://github.com/ssinsk/java/wiki/4.1-Interest_Earned)
 
 [4.2 Restaurant Bill]  (https://github.com/ssinsk/java/wiki/4.2-Restaurant-Bill)
+
+[4.3 Vars Consts Calculations](https://github.com/ssinsk/java/wiki/4.3-Vars_Consts_Calculations)
