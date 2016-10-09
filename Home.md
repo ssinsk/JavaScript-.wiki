@@ -1,6 +1,6 @@
 ## **JavaScript** & **Java**
 
-**[JavaScript]**
+**JavaScript**
 
 [1.1. Sum of two numbers](https://github.com/ssinsk/java/wiki/1.1.-Sum-of-two-numbers)
 
@@ -16,7 +16,7 @@
 
 [2.4 Steganografy](https://github.com/ssinsk/java/wiki/2.4-Steganografy)
 
-**[Java]**
+**Java**
 
 [4.1 Interest Earned](https://github.com/ssinsk/java/wiki/4.1-Interest_Earned)
 
