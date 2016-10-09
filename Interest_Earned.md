@@ -14,12 +14,11 @@
  */
 
 
-package interestearned;
-import javax.swing.JOptionPane;
-// import Decimal Format class 
-import java.text.DecimalFormat;
-public class InterestEarned 
-{
+    package interestearned;
+    import javax.swing.JOptionPane;
+    import java.text.DecimalFormat;
+    public class InterestEarned 
+    {
  	public static void main(String [] args)
  	{       
                 String inputString; // For reading input
