@@ -29,3 +29,7 @@
 [4.3 Vars Consts Calculations](https://github.com/ssinsk/java/wiki/4.3-Vars_Consts_Calculations)
 
 [4.4 Vending Machine] (https://github.com/ssinsk/java/wiki/4.4-Vending-Machine)
+
+[4.5 Math Tutor] (https://github.com/ssinsk/java/wiki/Math-Tutor)
+
+[4.6 The Greatest and the Least of These](https://github.com/ssinsk/java/wiki/The-Greatest-and-the-Least-of-These)
