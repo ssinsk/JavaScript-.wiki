@@ -23,3 +23,5 @@
 [4.2 Restaurant Bill]  (https://github.com/ssinsk/java/wiki/4.2-Restaurant-Bill)
 
 [4.3 Vars Consts Calculations](https://github.com/ssinsk/java/wiki/4.3-Vars_Consts_Calculations)
+
+[4.4 Vending Machine] (https://github.com/ssinsk/java/wiki/4.4-Vending-Machine)
