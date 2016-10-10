@@ -1,8 +1,7 @@
 
-   package mathtutor;
-   import java.util.Scanner;
-   public class MathTutor {
-    public static void main(String[] args) {
+     import java.util.Scanner;
+     public class MathTutor {
+     public static void main(String[] args) {
 
         String str;   // To hold input string
         int num1;   // number 1  
