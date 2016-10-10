@@ -22,12 +22,12 @@
             try // trying to convert string to integer, expecting exceptions
             {
                 num = Integer.parseInt(str);  // convertion.           
-// At this point exception may happen.           
-// Exception will throw execution into the "catch" block right away           
-//If convertion went well, execution coninues to the next statement below           
+     // At this point exception may happen.           
+     // Exception will throw execution into the "catch" block right away           
+     //If convertion went well, execution coninues to the next statement below           
                 //again = false;
-// stop input validation loop           
-// continue with the program         
+     // stop input validation loop           
+     // continue with the program         
             } catch (Exception e) // handle the exception below         
             {
                 System.out.println("INPUT ERROR: Please enter an integer number!!");
@@ -53,6 +53,6 @@
                 min = num;
             }
             count++;
-        }
-     }
-  }
+         }
+      }
+   }
