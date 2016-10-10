@@ -1,17 +1,7 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
-package mathtutor;
 
-import java.util.Scanner;
-
-/**
- *
- * @author olga
- */
-public class MathTutor {
+   package mathtutor;
+   import java.util.Scanner;
+   public class MathTutor {
 
     /**
      * @param args the command line arguments
@@ -32,7 +22,7 @@ public class MathTutor {
         boolean menuRepeat = true; //controls the repetition of the whole choice and calculation process 
         while (menuRepeat) // menu repitition loop
         {
-            System.out.print("\nPlease choose one of the options below\n Enter 1 for addition \n Enter 2 for subtraction \n Enter 3 to quit the program\n :> ");
+            System.out.print("\nPlease choose one of the options below\n Enter 1 for addition \n Enter 2 for      subtraction \n Enter 3 to quit the program\n :> ");
             // Create a Scanner object to read input.
             Scanner keyboard = new Scanner(System.in);
             boolean again = true; // cotrol variable for input validation loop
@@ -91,7 +81,7 @@ public class MathTutor {
                 }
             }
 
+          }
         }
-    }
 
-}
+      }
