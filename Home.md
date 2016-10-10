@@ -16,6 +16,10 @@
 
 [2.4 Steganografy](https://github.com/ssinsk/java/wiki/2.4-Steganografy)
 
+[3.1 Creating an Image Algorithmically]  (https://github.com/ssinsk/java/wiki/3.1-Creating-an-Image-Algorithmically)
+
+[3.2 Modifying an image] (https://github.com/ssinsk/java/wiki/3.2-Modifying-an-image)
+
 **Java**
 
 [4.1 Interest Earned](https://github.com/ssinsk/java/wiki/4.1-Interest_Earned)
