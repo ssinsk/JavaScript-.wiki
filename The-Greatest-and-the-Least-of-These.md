@@ -1,8 +1,7 @@
 
-  package greatestandleast;
-
-  import java.util.Scanner;
-  public class GreatestAndLeast {
+    package greatestandleast;
+    import java.util.Scanner;
+    public class GreatestAndLeast {
     public static void main(String[] args) {
         int num = 0, max = 0, min = 0;
         int count = 0;
@@ -54,5 +53,5 @@
             }
             count++;
          }
-      }
+       }
    }
